@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+   <title>Currency Converter</title>
+
+   <style>
+
+      body{
+         font-family: Arial;
+         padding: 20px;
+      }
+
+      input, select, button{
+         padding: 10px;
+         margin: 10px;
+      }
+
+   </style>
+
+</head>
+
+<body>
+
+   <h1>Currency Converter</h1>
+
+   <input
+      type="number"
+      id="amount"
+      placeholder="Enter Amount"
+   >
+
+   <select id="fromCurrency">
+
+      <option value="USD">USD</option>
+      <option value="INR">INR</option>
+      <option value="EUR">EUR</option>
+      <option value="GBP">GBP</option>
+
+   </select>
+
+   <select id="toCurrency">
+
+      <option value="INR">INR</option>
+      <option value="USD">USD</option>
+      <option value="EUR">EUR</option>
+      <option value="GBP">GBP</option>
+
+   </select>
+
+   <button id="convertBtn">
+      Convert
+   </button>
+
+   <h2 id="result"></h2>
+
+   <script src="1.js"></script>
+
+</body>
+</html>
